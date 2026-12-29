@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LK Group | Creator & UGC campaigns in Jordan</title>
+<meta name="description" content="LK Group runs content-creator and UGC campaigns for factories and brands in Jordan, with the country's largest micro-influencer network. Based in Abdoun, Amman.">
+<meta name="keywords" content="LK Group, Lambent Kunzite Group, Khalil Omran, UGC Jordan, influencer marketing Jordan, content creators Amman, حملات صناع المحتوى, مايكرو انفلونسر الأردن, خليل عمران">
+<meta property="og:title" content="LK Group | Creator & UGC campaigns in Jordan">
+<meta property="og:description" content="LK Group runs content-creator and UGC campaigns for factories and brands in Jordan, with the country's largest micro-influencer network. Based in Abdoun, Amman.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="lk-logo.png">
+<link rel="icon" type="image/png" href="lk-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Layout: bright white page in LK's black and white. A phone in the hero plays the clients as stories; the only colour on the page is the clients' own logos. Black bands break the white. */
+:root{--paper:#fff;--ink:#0a0a0a;--soft:#f3f3f3;--line:#dcdcdc;--mute:#6b6b6b;--on-ink:#fff;--on-ink-mute:#b9b9b9;--ink2:#1c1c1c;
+  --font:'Alexandria',system-ui,'Segoe UI',Tahoma,sans-serif;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:var(--font);background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:6px}
+.dark :focus-visible{outline-color:var(--on-ink)}
+[data-en]{display:none}
+html[lang=en] [data-ar]{display:none}
+html[lang=en] [data-en]{display:revert}
+.wrap{max-width:1280px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{text-wrap:balance}
+
+/* NAV */
+nav{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:max(12px,env(safe-area-inset-left,0px));right:max(12px,env(safe-area-inset-right,0px));z-index:50;
+  display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 8px 6px 14px;border-radius:999px;
+  background:var(--paper);border:1.5px solid var(--ink);box-shadow:0 6px 0 var(--ink)}
+html[lang=ar] nav{padding:6px 14px 6px 8px}
+nav .logo img{height:46px;width:auto}
+nav .right{display:flex;align-items:center;gap:6px;min-width:0}
+nav .links{display:flex}
+nav .links a{font-size:14px;padding:10px 14px;border-radius:999px;color:var(--mute);transition:color .2s}
+nav .links a:hover{color:var(--ink)}
+.pill{display:inline-block;font-size:14px;font-weight:500;border:1.5px solid var(--ink);cursor:pointer;border-radius:999px;padding:10px 18px;transition:transform .2s,box-shadow .2s;white-space:nowrap}
+.pill:hover{transform:translateY(-2px);box-shadow:0 4px 0 var(--ink)}
+.pill.k{background:var(--ink);color:var(--on-ink)}
+.pill.o{background:var(--paper);color:var(--ink)}
+.dark .pill{border-color:var(--on-ink)}
+.dark .pill:hover{box-shadow:0 4px 0 var(--on-ink)}
+.dark .pill.w{background:var(--on-ink);color:var(--ink)}
+.dark .pill.g{background:transparent;color:var(--on-ink)}
+
+/* HERO */
+.hero{padding:128px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.hero .txt{min-width:0}
+.kicker{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.kicker>span{font-size:13px;border:1.5px solid var(--ink);border-radius:999px;padding:6px 14px}
+.kicker .live{background:var(--ink);color:var(--on-ink);display:inline-flex;align-items:center;gap:8px}
+.kicker .live i{width:8px;height:8px;border-radius:50%;background:var(--on-ink);animation:blink 1.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{font-weight:900;font-size:clamp(42px,7vw,108px);line-height:1.02;letter-spacing:-.02em}
+html[lang=ar] .hero h1{line-height:1.25;letter-spacing:0}
+.hero h1 .hl{background:var(--ink);color:var(--on-ink);padding:0 .18em;border-radius:.18em;display:inline-block;transform:rotate(-1.5deg);margin-top:.12em}
+.hero p{max-width:46ch;font-size:clamp(16px,1.35vw,19px);font-weight:300;line-height:1.8;color:var(--ink2);margin:30px 0 28px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.hero .pill{padding:15px 26px;font-size:15px}
+
+/* PHONE – plays the clients as stories */
+.stage{position:relative;justify-self:center;padding:22px 34px}
+.phone{position:relative;width:clamp(230px,23vw,290px);aspect-ratio:9/18.6;border-radius:44px;background:var(--paper);border:10px solid var(--ink);overflow:hidden;cursor:pointer;
+  box-shadow:14px 14px 0 var(--soft),14px 14px 0 1.5px var(--ink);transform:rotate(3deg);display:block;padding:0;color:var(--ink);text-align:start}
+html[lang=en] .phone{transform:rotate(-3deg)}
+.bars{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:4px;z-index:3}
+.bars i{flex:1;height:3px;border-radius:3px;background:var(--line);overflow:hidden}
+.bars i::after{content:"";display:block;height:100%;width:0;background:var(--ink)}
+.bars i.done::after{width:100%}
+.bars i.run::after{animation:fill 2.8s linear forwards}
+@keyframes fill{to{width:100%}}
+.who{position:absolute;top:26px;left:14px;right:14px;display:flex;align-items:center;gap:8px;z-index:3;font-size:12px;font-weight:700;direction:ltr}
+.who img{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--ink);object-fit:cover}
+.who small{font-weight:400;color:var(--mute)}
+.slide{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transition:opacity .35s}
+.slide.on{opacity:1}
+.slide img{max-width:74%;max-height:30%;object-fit:contain}
+.slide .cap{position:absolute;bottom:58px;left:16px;right:16px;text-align:center}
+.slide .cap b{display:block;font-size:17px;font-weight:900}
+.slide .cap small{font-size:12px;color:var(--mute)}
+.reply{position:absolute;bottom:14px;left:14px;right:14px;z-index:3;display:flex;align-items:center;gap:8px}
+.reply>span{flex:1;border:1.5px solid var(--ink);border-radius:999px;font-size:11px;padding:8px 12px;color:var(--mute)}
+.reply svg{width:22px;height:22px;flex:none}
+.stk{position:absolute;z-index:4;font-size:13px;font-weight:700;border:1.5px solid var(--ink);border-radius:999px;padding:8px 14px;background:var(--paper);box-shadow:0 4px 0 var(--ink);animation:bob 4s ease-in-out infinite}
+.stk.k{background:var(--ink);color:var(--on-ink);box-shadow:0 4px 0 var(--line)}
+.stk svg{width:16px;height:16px;display:inline-block;vertical-align:-3px}
+.s1{top:8%;inset-inline-start:-6px;rotate:-8deg}
+.s2{top:44%;inset-inline-end:-10px;animation-delay:-1.3s}
+.s3{bottom:9%;inset-inline-start:0;animation-delay:-2.4s}
+@keyframes bob{50%{translate:0 -8px}}
+
+/* TICKER */
+.ticker{background:var(--ink);color:var(--on-ink);overflow:hidden;padding:16px 0;transform:rotate(-1deg) scale(1.03);margin:6px 0 20px}
+.track{display:flex;gap:34px;width:max-content;animation:roll 30s linear infinite;font-weight:900;font-size:clamp(18px,2.2vw,28px);white-space:nowrap;align-items:center}
+html[lang=ar] .track{animation-name:roll-rtl}
+.track i{font-style:normal;opacity:.5}
+@keyframes roll{to{transform:translateX(-50%)}}
+@keyframes roll-rtl{to{transform:translateX(50%)}}
+
+/* STORY RINGS – clients */
+.stories{padding:60px 0 100px}
+.eyebrow{font-size:14px;color:var(--mute);margin-bottom:20px}
+.sec-title{font-weight:900;font-size:clamp(34px,5.4vw,78px);line-height:1.05;letter-spacing:-.02em;max-width:15ch}
+html[lang=ar] .sec-title{line-height:1.25;letter-spacing:0}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px;border:1.5px solid var(--ink);border-radius:32px;overflow:hidden;box-shadow:0 10px 0 var(--ink);background:var(--ink);gap:1.5px}
+.tile{position:relative;background:var(--paper);aspect-ratio:16/10;display:grid;place-items:center;padding:26px 26px 54px;min-width:0;transition:background .25s}
+.tile img{position:absolute;top:13%;left:16%;width:68%;height:58%;object-fit:contain;transition:transform .3s}
+.tile:hover img{transform:scale(1.08) rotate(-2deg)}
+.tile b{position:absolute;bottom:16px;inset-inline:20px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+.tile b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ink);flex:none}
+.tile.next{background:var(--ink);color:var(--on-ink)}
+.tile.next .plus{font-size:clamp(54px,7vw,96px);font-weight:300;line-height:1;transition:transform .3s}
+.tile.next:hover .plus{transform:rotate(90deg)}
+.tile.next b::before{background:var(--on-ink)}
+html[lang=ar] .tile.next b{letter-spacing:0}
+
+/* SERVICES – black band */
+.dark{background:var(--ink);color:var(--on-ink)}
+.services{padding:110px 0}
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:56px}
+.svc{border-radius:30px;padding:38px;min-height:280px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;border:1.5px solid #3a3a3a;min-width:0}
+.svc.big{grid-row:span 2;background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.svc h3{font-weight:700;font-size:clamp(23px,2.3vw,34px);line-height:1.3}
+.svc p{font-weight:300;font-size:16px;line-height:1.8;max-width:42ch;color:var(--on-ink-mute);margin-top:12px}
+.svc.big p{color:var(--ink2)}
+.ico{width:56px;height:56px;border-radius:50%;background:var(--paper);color:var(--ink);display:grid;place-items:center}
+.svc.big .ico{background:var(--ink);color:var(--on-ink)}
+.ico svg{width:24px;height:24px}
+.cloud{display:flex;flex-wrap:wrap;margin-top:32px;padding-inline-start:10px}
+.cloud span{width:56px;height:56px;border-radius:50%;background:var(--c);border:2.5px solid var(--paper);margin-inline-start:-10px;margin-top:6px}
+
+/* PROCESS */
+.process{padding:110px 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:56px}
+.step{border-radius:30px;border:1.5px solid var(--ink);padding:30px 28px 34px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;transition:transform .25s,box-shadow .25s;min-width:0}
+.step:hover{transform:translateY(-6px);box-shadow:0 8px 0 var(--ink)}
+.step b{font-weight:900;font-size:68px;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.step:hover b{color:var(--ink)}
+.step h3{font-weight:700;font-size:21px;margin-bottom:8px}
+.step p{font-weight:300;color:var(--mute);font-size:15px;line-height:1.7}
+
+/* OFFICE */
+.office{padding:0 0 110px}
+.office-card{display:grid;grid-template-columns:1.1fr .9fr;border:1.5px solid var(--ink);border-radius:36px;overflow:hidden;box-shadow:0 10px 0 var(--ink)}
+.office-card .txt{padding:52px 44px;display:flex;flex-direction:column;gap:22px;min-width:0}
+.office-card h2{font-weight:900;font-size:clamp(32px,4.4vw,60px);line-height:1.2}
+.addr{font-size:clamp(18px,1.7vw,22px);line-height:1.9;font-weight:300;color:var(--ink2)}
+.addr b{font-weight:700;color:var(--ink)}
+.map{position:relative;min-height:320px;background:var(--soft);border-inline-start:1.5px solid var(--ink);
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px}
+.map::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 46%,#fff 46%,#fff 53%,transparent 53%),linear-gradient(20deg,transparent 60%,#fff 60%,#fff 65%,transparent 65%)}
+.pin{position:absolute;top:50%;left:50%;transform:translate(-50%,-100%);display:grid;justify-items:center;gap:8px}
+.pin svg{width:46px;height:46px}
+.pin span{background:var(--ink);color:var(--on-ink);font-size:13px;font-weight:700;padding:7px 14px;border-radius:999px;white-space:nowrap}
+.pin i{position:absolute;bottom:26px;width:70px;height:70px;border-radius:50%;border:1.5px solid var(--ink);opacity:.5;animation:ping 2.4s ease-out infinite;transform:translateY(50%)}
+@keyframes ping{from{transform:translateY(50%) scale(.3);opacity:.7}to{transform:translateY(50%) scale(1.5);opacity:0}}
+
+/* CONTACT */
+.contact{padding:0 0 28px}
+.cta-card{border-radius:44px;padding:92px 36px;text-align:center}
+.cta-card h2{font-weight:900;font-size:clamp(44px,7.4vw,112px);line-height:1;letter-spacing:-.03em}
+html[lang=ar] .cta-card h2{line-height:1.2;letter-spacing:0}
+.cta-card p{font-weight:300;font-size:18px;color:var(--on-ink-mute);max-width:44ch;margin:24px auto 36px;line-height:1.75}
+.cta-card .actions{justify-content:center}
+.cta-card .pill{padding:18px 30px;font-size:16px}
+.ways{display:flex;justify-content:center;gap:14px 44px;flex-wrap:wrap;margin-top:40px;padding-top:32px;border-top:1px solid #333}
+.ways div{font-size:13px;color:var(--on-ink-mute)}
+.ways b{display:block;font-size:18px;font-weight:700;color:var(--on-ink);margin-top:6px;direction:ltr;user-select:all}
+footer{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:28px 0 10px;color:var(--mute);font-size:13px;flex-wrap:wrap}
+footer img{height:64px}
+
+@media (max-width:900px){
+  nav .links{display:none}
+  .hero{padding:112px 0 50px}
+  .hero .wrap{grid-template-columns:1fr;gap:30px}
+  .svc-grid{grid-template-columns:1fr}
+  .wall{grid-template-columns:1fr 1fr;border-radius:26px}
+  .tile{aspect-ratio:4/3}
+  .tile.next{grid-column:span 2;aspect-ratio:3/1}
+  .tile{padding:18px 18px 46px}.tile b{bottom:13px;inset-inline:14px;font-size:11.5px}
+  .steps{grid-template-columns:1fr 1fr}
+  .services,.process{padding:80px 0}
+  .office{padding-bottom:80px}
+  .office-card{grid-template-columns:1fr}
+  .office-card .txt{padding:36px 26px}
+  .map{min-height:250px;border-inline-start:none;border-top:1.5px solid var(--ink)}
+  .cta-card{padding:68px 22px;border-radius:30px}
+}
+@media (max-width:520px){
+  .steps{grid-template-columns:1fr}.step{min-height:0}
+  nav .cta{display:none}
+  .arrows{display:none}
+  .stage{padding:18px 26px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"LK Group","alternateName":"Lambent Kunzite Group","description":"Content-creator and UGC campaigns for factories and brands in Jordan.","founder":{"@type":"Person","name":"Khalil Omran"},"address":{"@type":"PostalAddress","streetAddress":"Al-Shajara Street, Abdoun","addressLocality":"Amman","addressCountry":"JO"},"telephone":"+962775550810","sameAs":["https://www.instagram.com/lambentkunzite.jo"]}
+</script>
+</head>
+<body>
+<nav aria-label="Main">
+  <a href="#top" class="logo"><img src="lk-logo.png" alt="LK Group"></a>
+  <div class="right">
+    <div class="links">
+      <a href="#clients"><span data-ar>عملاؤنا</span><span data-en>Clients</span></a>
+      <a href="#services"><span data-ar>خدماتنا</span><span data-en>Services</span></a>
+      <a href="#office"><span data-ar>المكتب</span><span data-en>Office</span></a>
+      <a href="#contact"><span data-ar>تواصل</span><span data-en>Contact</span></a>
+    </div>
+    <button class="pill o" id="langBtn" type="button">English</button>
+    <a class="pill k cta" href="https://wa.me/962775550810"><span data-ar>ابدأ حملتك</span><span data-en>Start a campaign</span></a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="txt">
+      <div class="kicker">
+        <span class="live"><i></i><span data-ar>حملات صنّاع محتوى</span><span data-en>Creator campaigns</span></span>
+        <span>UGC</span>
+        <span><span data-ar>للمصانع والماركات</span><span data-en>For factories and brands</span></span>
+        <span><span data-ar>عبدون، عمّان</span><span data-en>Abdoun, Amman</span></span>
+      </div>
+      <h1>
+        <span data-ar>منتجك،<br>بصوت <span class="hl">صنّاع المحتوى.</span></span>
+        <span data-en>Your product,<br>in <span class="hl">creators' voices.</span></span>
+      </h1>
+      <p>
+        <span data-ar>LK Group شركة بتصمّم وبتنفّذ حملات مع صنّاع المحتوى وصنّاع الـ UGC للمصانع والماركات في الأردن، من أكبر قاعدة مايكرو إنفلونسر بالبلد.</span>
+        <span data-en>LK Group plans and runs content-creator and UGC campaigns for factories and brands in Jordan, powered by the country's largest micro-influencer network.</span>
+      </p>
+      <div class="actions">
+        <a class="pill k" href="https://wa.me/962775550810"><span data-ar>احكي معنا</span><span data-en>Talk to us</span></a>
+        <a class="pill o" href="#clients"><span data-ar>مع مين اشتغلنا</span><span data-en>Who we work with</span></a>
+      </div>
+    </div>
+
+    <div class="stage">
+      <span class="stk k s1">UGC</span>
+      <span class="stk s3"><span data-ar>اكبس عالموبايل</span><span data-en>Tap the phone</span></span>
+      <button class="phone" id="phone" type="button" aria-label="Next client story">
+        <span class="bars" id="bars"></span>
+        <span class="who"><img src="lk-logo.png" alt=""><span>lk group <small>· Amman</small></span></span>
+        <span class="slide on"><img src="logo-touri.png" alt="Touri"><span class="cap"><b>Touri</b><small><span data-ar>مواد تنظيف</span><span data-en>Cleaning products</span></small></span></span>
+        <span class="slide"><img src="logo-madar.png" alt="Madar Group"><span class="cap"><b>Madar Group</b><small><span data-ar>مواد تنظيف</span><span data-en>Cleaning products</span></small></span></span>
+        <span class="slide"><img src="logo-roxol.png" alt="ROXOL"><span class="cap"><b>ROXOL</b><small><span data-ar>مواد تنظيف</span><span data-en>Cleaning products</span></small></span></span>
+        <span class="slide"><img src="logo-bioxcin.png" alt="Bioxcin"><span class="cap"><b>Bioxcin</b><small><span data-ar>عناية بالشعر</span><span data-en>Hair care</span></small></span></span>
+        <span class="slide"><img src="logo-gervital.png" alt="Gervital"><span class="cap"><b>Gervital</b></span></span>
+        <span class="slide"><img src="logo-jordina.png" alt="Jordina"><span class="cap"><b>Jordina</b></span></span>
+        <span class="slide"><img src="logo-uncle-osaka.png" alt="Uncle Osaka"><span class="cap"><b>Uncle Osaka</b></span></span>
+        <span class="slide"><img src="logo-the-pit.png" alt="The Pit"><span class="cap"><b>The Pit</b><small><span data-ar>هاوس أوف باربكيو</span><span data-en>House of Barbecue</span></small></span></span>
+        <span class="reply"><span><span data-ar>ابعت رسالة</span><span data-en>Send message</span></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M21 3L3 10.5l7 2.5 2.5 7z"/></svg></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true"><div class="track" id="track">
+  <span data-ar>حملات صنّاع محتوى</span><span data-en>Creator campaigns</span><i>✦</i>
+  <span>UGC</span><i>✦</i>
+  <span data-ar>مايكرو إنفلونسرز</span><span data-en>Micro-influencers</span><i>✦</i>
+  <span data-ar>للمصانع والماركات</span><span data-en>For factories and brands</span><i>✦</i>
+  <span data-ar>صُنع في عمّان</span><span data-en>Made in Amman</span><i>✦</i>
+</div></div>
+
+<section class="stories" id="clients" aria-labelledby="cl-h">
+  <div class="wrap">
+    <h2 class="sec-title" id="cl-h"><span data-ar>اشتغلنا معهم.</span><span data-en>We've worked with.</span></h2>
+    <div class="wall">
+      <div class="tile"><img src="logo-touri.png" alt=""><b>Touri</b></div>
+      <div class="tile"><img src="logo-madar.png" alt=""><b>Madar Group</b></div>
+      <div class="tile"><img src="logo-roxol.png" alt=""><b>ROXOL</b></div>
+      <div class="tile"><img src="logo-bioxcin.png" alt=""><b>Bioxcin</b></div>
+      <div class="tile"><img src="logo-gervital.png" alt=""><b>Gervital</b></div>
+      <div class="tile"><img src="logo-jordina.png" alt=""><b>Jordina</b></div>
+      <div class="tile"><img src="logo-uncle-osaka.png" alt=""><b>Uncle Osaka</b></div>
+      <div class="tile"><img src="logo-the-pit.png" alt=""><b>The Pit</b></div>
+      <a class="tile next" href="#contact"><span class="plus">+</span><b><span data-ar>علامتك الجاي؟</span><span data-en>Your brand next?</span></b></a>
+    </div>
+  </div>
+</section>
+
+<section class="services dark" id="services">
+  <div class="wrap">
+    <h2 class="sec-title"><span data-ar>كل اللي بتحتاجه حملتك، بمكان واحد.</span><span data-en>Everything your campaign needs, in one place.</span></h2>
+    <div class="svc-grid">
+      <div class="svc big">
+        <div>
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.8-3.2 3-5 5.5-5s4.7 1.8 5.5 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c2.3 0 4 1.5 4.6 4"/></svg></div>
+          <div class="cloud" aria-hidden="true">
+            <span style="--c:#111"></span><span style="--c:#bbb"></span><span style="--c:#555"></span><span style="--c:#ddd"></span><span style="--c:#222"></span><span style="--c:#999"></span><span style="--c:#ccc"></span><span style="--c:#444"></span><span style="--c:#aaa"></span><span style="--c:#111"></span><span style="--c:#e5e5e5"></span><span style="--c:#777"></span>
+          </div>
+        </div>
+        <div>
+          <h3><span data-ar>أكبر قاعدة مايكرو إنفلونسر بالأردن</span><span data-en>Jordan's largest micro-influencer network</span></h3>
+          <p><span data-ar>صنّاع محتوى بكل المجالات والمحافظات، ومنبني لكل عميل قائمة جديدة على مقاس جمهوره ومنتجه وهدفه.</span><span data-en>Creators across every niche and city. For each client we build a fresh list matched to their audience, product and goal.</span></p>
+        </div>
+      </div>
+      <div class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h3l3-7 4 14 3-7h3"/></svg></div>
+        <div>
+          <h3><span data-ar>حملات صنّاع المحتوى</span><span data-en>Creator campaigns</span></h3>
+          <p><span data-ar>من الفكرة واختيار الأسماء، لحد التصوير والنشر ومتابعة النتائج.</span><span data-en>From the idea and creator picks to shooting, publishing and follow-up.</span></p>
+        </div>
+      </div>
+      <div class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 9.5l3.2 2.5-3.2 2.5z" fill="currentColor"/></svg></div>
+        <div>
+          <h3><span data-ar>محتوى UGC</span><span data-en>UGC content</span></h3>
+          <p><span data-ar>فيديوهات عفوية بتحكي عن منتجك متل ما بيحكي عنه الزبون، جاهزة للإعلانات والسوشال.</span><span data-en>Natural videos that talk about your product the way customers do, ready for ads and social.</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <h2 class="sec-title"><span data-ar>من أول مكالمة لحد النشر.</span><span data-en>From first call to launch.</span></h2>
+    <div class="steps">
+      <div class="step"><b>1</b><div><h3><span data-ar>نفهم علامتك</span><span data-en>We get your brand</span></h3><p><span data-ar>المنتج، الجمهور، وشو بدك تحقق.</span><span data-en>Your product, audience and goal.</span></p></div></div>
+      <div class="step"><b>2</b><div><h3><span data-ar>نختار الأصوات</span><span data-en>We pick the voices</span></h3><p><span data-ar>قائمة صنّاع محتوى مختارة إلك بالاسم.</span><span data-en>A creator shortlist chosen for you.</span></p></div></div>
+      <div class="step"><b>3</b><div><h3><span data-ar>ننتج المحتوى</span><span data-en>We produce</span></h3><p><span data-ar>الفكرة، السكريبت، والتصوير.</span><span data-en>Concept, script and shoot.</span></p></div></div>
+      <div class="step"><b>4</b><div><h3><span data-ar>ننشر ونتابع</span><span data-en>We launch</span></h3><p><span data-ar>نشر منظّم ومتابعة لكل حملة.</span><span data-en>Coordinated posting and follow-up.</span></p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="office" id="office">
+  <div class="wrap">
+    <div class="office-card">
+      <div class="txt">
+        <h2><span data-ar>تعال اشرب قهوتك عنا.</span><span data-en>Come have a coffee with us.</span></h2>
+        <p class="addr">
+          <span data-ar><b>مكتب LK Group</b><br>عبدون، شارع الشجرة<br>خلف السفارة السعودية<br>عمّان، الأردن</span>
+          <span data-en><b>LK Group office</b><br>Abdoun, Al-Shajara Street<br>Behind the Saudi Embassy<br>Amman, Jordan</span>
+        </p>
+        <div class="actions">
+          <a class="pill k" href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9+%D8%A7%D9%84%D8%B4%D8%AC%D8%B1%D8%A9+%D8%B9%D8%A8%D8%AF%D9%88%D9%86+%D8%B9%D9%85%D8%A7%D9%86"><span data-ar>افتح بالخرائط</span><span data-en>Open in Maps</span></a>
+        </div>
+      </div>
+      <div class="map" aria-hidden="true">
+        <div class="pin"><i></i><span data-ar>شارع الشجرة</span><span data-en>Al-Shajara St.</span>
+          <svg viewBox="0 0 24 24" fill="#0a0a0a"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="cta-card dark">
+      <h2><span data-ar>يلا نحكي.</span><span data-en>Let's talk.</span></h2>
+      <p><span data-ar>احكيلنا عن منتجك، ومنرجعلك بفكرة وقائمة صنّاع محتوى على مقاسك.</span><span data-en>Tell us about your product and we'll come back with an idea and a creator list made for you.</span></p>
+      <div class="actions">
+        <a class="pill w" href="https://wa.me/962775550810"><span data-ar>راسلنا على واتساب</span><span data-en>Message us on WhatsApp</span></a>
+        <a class="pill g" href="https://www.instagram.com/lambentkunzite.jo"><span data-ar>تابعنا على إنستغرام</span><span data-en>Follow us on Instagram</span></a>
+      </div>
+      <div class="ways">
+        <div><span data-ar>اتصال أو واتساب</span><span data-en>Call or WhatsApp</span><b>0775 550 810</b></div>
+        <div><span data-ar>إنستغرام</span><span data-en>Instagram</span><b>@lambentkunzite.jo</b></div>
+        <div><span data-ar>المكتب</span><span data-en>Office</span><b style="direction:inherit"><span data-ar>عبدون، شارع الشجرة</span><span data-en>Abdoun, Al-Shajara St.</span></b></div>
+      </div>
+    </div>
+    <footer>
+      <img src="lk-logo.png" alt="LK Group">
+      <span><span data-ar>عبدون، عمّان، الأردن</span><span data-en>Abdoun, Amman, Jordan</span> · © 2026 LK Group</span>
+    </footer>
+  </div>
+</section>
+
+<script>
+  const root=document.documentElement, btn=document.getElementById('langBtn');
+  function setLang(l){
+    root.lang=l; root.dir=l==='ar'?'rtl':'ltr';
+    btn.textContent=l==='ar'?'English':'عربي';
+  }
+  setLang('en');
+  btn.addEventListener('click',()=>setLang(root.lang==='ar'?'en':'ar'));
+
+  // ticker: duplicate for a seamless loop
+  const t=document.getElementById('track'); t.innerHTML+=t.innerHTML;
+
+  // phone stories
+  const phone=document.getElementById('phone'), slides=[...phone.querySelectorAll('.slide')], bars=document.getElementById('bars');
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  slides.forEach(()=>bars.appendChild(document.createElement('i')));
+  const ticks=[...bars.children]; let cur=0;
+  function story(n){
+    cur=(n+slides.length)%slides.length;
+    slides.forEach((sl,i)=>sl.classList.toggle('on',i===cur));
+    ticks.forEach((b,i)=>{b.className=''; void b.offsetWidth; b.className=i<cur?'done':(i===cur?(still?'done':'run'):'')});
+  }
+  bars.addEventListener('animationend',()=>story(cur+1));
+  phone.addEventListener('click',()=>story(cur+1));
+  story(0);
+
+</script>
+</body>
+</html>
